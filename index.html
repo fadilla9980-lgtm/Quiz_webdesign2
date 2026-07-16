@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-4.6.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: var(--navy);">
+        <a class="navbar-brand " href="#" data-page="home">
+            Politeknik Cakra Nusantara
+        </a>
+    
+        <div class="collapse navbar-collapse" id="navbarLinks">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link  active" href="#" data-page="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link  " href="#" data-page="akademik">Akademik</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link  " href="#" data-page="dosen">Dosen</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="#" data-page="kontak">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div id="page-home" class="page-view active" style="padding-top:56px;">
+        <section class="hero-section text-white text-center">
+            <div class="container">
+                <span class="badge badge-warning text-dark mb-3 px-3 py-2" style="font-size: 12px;letter-spacing:.05em;">
+                    Politeknik Cakra Nusantara
+                </span>
+                <h1 class="display-4 font-weight-bold mb-3">
+                    Membentuk Tenaga Profesional<br>Manajemen Informatika
+                </h1>
+                <p class="lead text-white-50 mb-4">
+                    Program vokasi D3 yang memadukan keterampilan web, basis data,<br>sistem informasi untuk kebutuhan industri masa kini.
+                </p>
+                <button class="btn btn-warning text-dark font-weight-bold px-4 mr-2" data-page="akademik">
+                    Lihat Program Studi
+                </button>
+                <button class="btn btn-outline-light-px-4" data-page="kontak">
+                    Hubungi Kami
+                </button>
+            </div>
+        </section>
+       
+        <section class="py-5 lg-light">
+            <div class="text-uppercase font-weight-bold small mb-1" style="color: var(--navy);letter-spacing: 06em;">
+                <p>Informasi Terbaru</p>
+                <h2 class="font-weight-bold mb-4" style="color: var(--navy);">Berita & Pengumuman</h2>
+                
+                <div class="carowsel-iner rounded">
+                    <ol class="carowsel-indicators">
+                        <li data-target="karowselBerita" data-slide-to="0" class="active"></li>
+                        <li data-target="karowselBerita" data-slide-to="1"></li>
+                        <li data-target="karowselBerita" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carowsel-iner" rounded>
+                        
+                        <div class="carowsel-item active">
+                            <div class="slide-plaacholder" style="background: linear-gradient(120deg, #132513)#1e1a80;">
+                                <span>Akademik</span>
+                                <h4>pendaftaran KRS Semester Ganjil 2026/2027 Dibuka</h4>
+                                <p>Mahasiswa aktif daapat mengisi KRS mulai 1 juli 2026 via portal Akademik</p>
+                            </div>
+                        </div>
+                        <div>
+                            <div>
+                                <span>wisuda</span>
+                                <h4>wisuda periode 11 tahun 2025</h4>
+                                <p>selamat kepada 142 lulusan baru, semoga suksess di dunia kerja.</p>
+                            </div>
+                        </div>
+                        <div>
+                            <div>
+                                <span>prestasi</span>
+                                <h4>juara 1 lomba Web Design tingkat provinsi</h4>
+                                <p>Tim mahasiswa D3 Manajemen Informatika raih penghargaan tinggi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="page-akademik" class="page-view " style="padding-top:56px;">
+        <div class="text-white py-4" style="background-color: var(--navy);">
+            <div class="container">
+                <span class="badge badge-warning text-dark mb-2"> Program Studi</span>
+                <h1 class="h3 font-weight-bold mb-1">D3 Manajemen Informatika</h1>
+                <p class="mb-0 text-white-50">Informasi lengkap seputar profil, kurikulum, dan matakuliah</p>
+            </div>
+        </div>
+    </div>
+    <div id="page-dosen" class="page-view " style="padding-top:56px;">
+        <div class="text-white py-4" style="background-color: var(--navy);">
+            <div class="container">
+                <span class="badge badge-warning text-dark mb-2"></span>
+                <h1 class="h3 font-weight-bold mb-1"></h1>
+                <p class="mb-0 text-white-50"></p>
+            </div>
+        </div>
+    </div>
+    <div id="page-kontak" class="page-view " style="padding-top:56px;">
+       <div class="text-white py-4" style="background-color: var(--navy);">
+            <div class="container">
+                <span class="badge badge-warning text-dark mb-2"></span>
+                <h1 class="h3 font-weight-bold mb-1"></h1>
+                <p class="mb-0 text-white-50"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
